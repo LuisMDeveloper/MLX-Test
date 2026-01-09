@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CF69A1652F0C6BE9003A55D2 /* MLX in Frameworks */ = {isa = PBXBuildFile; productRef = CF69A1642F0C6BE9003A55D2 /* MLX */; };
+		CF69A1682F0C6CF1003A55D2 /* AsyncAlgorithms in Frameworks */ = {isa = PBXBuildFile; productRef = CF69A1672F0C6CF1003A55D2 /* AsyncAlgorithms */; };
+		CF69A16B2F0C6DF1003A55D2 /* MLXLLM in Frameworks */ = {isa = PBXBuildFile; productRef = CF69A16A2F0C6DF1003A55D2 /* MLXLLM */; };
+		CF69A1812F0C7281003A55D2 /* MarkdownUI in Frameworks */ = {isa = PBXBuildFile; productRef = CF69A1802F0C7281003A55D2 /* MarkdownUI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		CF69A1442F0C6A83003A55D2 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +59,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CF69A16B2F0C6DF1003A55D2 /* MLXLLM in Frameworks */,
+				CF69A1652F0C6BE9003A55D2 /* MLX in Frameworks */,
+				CF69A1682F0C6CF1003A55D2 /* AsyncAlgorithms in Frameworks */,
+				CF69A1812F0C7281003A55D2 /* MarkdownUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +123,10 @@
 			);
 			name = "MLX Test";
 			packageProductDependencies = (
+				CF69A1642F0C6BE9003A55D2 /* MLX */,
+				CF69A1672F0C6CF1003A55D2 /* AsyncAlgorithms */,
+				CF69A16A2F0C6DF1003A55D2 /* MLXLLM */,
+				CF69A1802F0C7281003A55D2 /* MarkdownUI */,
 			);
 			productName = "MLX Test";
 			productReference = CF69A1362F0C6A80003A55D2 /* MLX Test.app */;
@@ -195,6 +210,12 @@
 			);
 			mainGroup = CF69A12D2F0C6A80003A55D2;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CF69A1632F0C6BE9003A55D2 /* XCRemoteSwiftPackageReference "mlx-swift" */,
+				CF69A1662F0C6CF1003A55D2 /* XCRemoteSwiftPackageReference "swift-async-algorithms" */,
+				CF69A1692F0C6DF1003A55D2 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */,
+				CF69A17F2F0C7281003A55D2 /* XCRemoteSwiftPackageReference "swift-markdown-ui" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = CF69A1372F0C6A80003A55D2 /* Products */;
 			projectDirPath = "";
@@ -405,6 +426,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -437,6 +459,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -578,6 +601,64 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CF69A1632F0C6BE9003A55D2 /* XCRemoteSwiftPackageReference "mlx-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ml-explore/mlx-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.29.1;
+			};
+		};
+		CF69A1662F0C6CF1003A55D2 /* XCRemoteSwiftPackageReference "swift-async-algorithms" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-async-algorithms.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.1;
+			};
+		};
+		CF69A1692F0C6DF1003A55D2 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ml-explore/mlx-swift-lm/";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.29.2;
+			};
+		};
+		CF69A17F2F0C7281003A55D2 /* XCRemoteSwiftPackageReference "swift-markdown-ui" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/gonzalezreal/swift-markdown-ui";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.4.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CF69A1642F0C6BE9003A55D2 /* MLX */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CF69A1632F0C6BE9003A55D2 /* XCRemoteSwiftPackageReference "mlx-swift" */;
+			productName = MLX;
+		};
+		CF69A1672F0C6CF1003A55D2 /* AsyncAlgorithms */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CF69A1662F0C6CF1003A55D2 /* XCRemoteSwiftPackageReference "swift-async-algorithms" */;
+			productName = AsyncAlgorithms;
+		};
+		CF69A16A2F0C6DF1003A55D2 /* MLXLLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CF69A1692F0C6DF1003A55D2 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXLLM;
+		};
+		CF69A1802F0C7281003A55D2 /* MarkdownUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CF69A17F2F0C7281003A55D2 /* XCRemoteSwiftPackageReference "swift-markdown-ui" */;
+			productName = MarkdownUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = CF69A12E2F0C6A80003A55D2 /* Project object */;
 }
